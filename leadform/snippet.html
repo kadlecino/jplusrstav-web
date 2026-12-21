@@ -1,0 +1,83 @@
+<!-- Poptávkový formulář. Služby, texty a pole přepiš na klienta. Načti leadform.css a leadform.js. -->
+        <!-- Ukázka: bez data-endpoint se nic neodešle. Ostrý provoz: data-endpoint="https://api.web3forms.com/submit" + access_key. -->
+        <form class="lf" data-leadform data-endpoint="" data-done="#poptavka-hotovo" aria-labelledby="poptavka-h">
+          <input type="hidden" name="subject" value="Nová poptávka z webu Mr. Sauber">
+          <input class="lf-trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <fieldset class="lf-field" data-required data-summary="Služby">
+            <legend>Co potřebujete? <span class="lf-hint">Vyberte jednu nebo víc.</span></legend>
+            <div class="lf-chips">
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Ruční mytí"><span>Ruční mytí</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Čištění interiéru"><span>Čištění interiéru</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Kůže"><span>Kůže</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Leštění laku"><span>Leštění laku</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Ochrana laku"><span>Ochrana laku</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Loď"><span>Loď</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Nevím, poraďte"><span>Nevím, poraďte</span></label>
+            </div>
+            <p class="lf-error">Vyberte aspoň jednu službu.</p>
+          </fieldset>
+
+          <div class="lf-row">
+            <div class="lf-field" data-summary="Auto nebo loď">
+              <label class="lf-label" for="lf-model">Auto nebo loď <span class="lf-hint">Značka a model</span></label>
+              <input id="lf-model" type="text" name="model" placeholder="např. Volvo XC90" autocomplete="off">
+            </div>
+            <fieldset class="lf-field" data-summary="Termín">
+              <legend>Kdy se vám to hodí?</legend>
+              <div class="lf-chips">
+                <label class="lf-chip"><input type="radio" name="termin" value="Co nejdřív"><span>Co nejdřív</span></label>
+                <label class="lf-chip"><input type="radio" name="termin" value="Do 14 dní"><span>Do 14 dní</span></label>
+                <label class="lf-chip"><input type="radio" name="termin" value="Domluvíme se" checked><span>Domluvíme se</span></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="lf-field" data-summary="Vyzvednutí">
+            <label class="lf-check"><input type="checkbox" name="vyzvednuti" value="Ano, vyzvedněte auto u mě"> Vyzvedněte auto u mě a vraťte ho čisté</label>
+          </div>
+
+          <div class="lf-field">
+            <span class="lf-label">Fotky auta <span class="lf-hint">Nepovinné. Podle fotek odhadneme cenu přesněji.</span></span>
+            <label class="lf-drop">
+              <input type="file" name="fotky" accept="image/*" multiple>
+              <strong>Přidat fotky</strong>
+              <span class="lf-hint">Přetáhněte je sem, nebo klepněte. Až 6 fotek.</span>
+            </label>
+            <ul class="lf-thumbs" aria-label="Přidané fotky"></ul>
+          </div>
+
+          <div class="lf-row">
+            <div class="lf-field" data-required data-summary="Jméno">
+              <label class="lf-label" for="lf-jmeno">Jméno</label>
+              <input id="lf-jmeno" type="text" name="jmeno" autocomplete="name">
+              <p class="lf-error">Napište, jak vám máme říkat.</p>
+            </div>
+            <div class="lf-field" data-required data-summary="Telefon">
+              <label class="lf-label" for="lf-tel">Telefon</label>
+              <input id="lf-tel" type="tel" name="telefon" autocomplete="tel" inputmode="tel">
+              <p class="lf-error">Napište telefon, aspoň 9 číslic.</p>
+            </div>
+          </div>
+
+          <div class="lf-field" data-summary="E-mail">
+            <label class="lf-label" for="lf-email">E-mail <span class="lf-hint">Nepovinné. Pošleme na něj cenu.</span></label>
+            <input id="lf-email" type="email" name="email" autocomplete="email">
+            <p class="lf-error">E-mail nemá správný tvar, např. jan@seznam.cz.</p>
+          </div>
+
+          <div class="lf-field" data-summary="Poznámka">
+            <label class="lf-label" for="lf-pozn">Poznámka <span class="lf-hint">Nepovinné</span></label>
+            <textarea id="lf-pozn" name="poznamka" placeholder="Např. skvrny na zadních sedačkách, pes v kufru"></textarea>
+          </div>
+
+          <p class="lf-status" role="alert"></p>
+          <button class="lf-submit" type="submit">Odeslat poptávku</button>
+        </form>
+
+        <div class="lf-done" id="poptavka-hotovo" hidden>
+          <h3>Poptávka odeslaná</h3>
+          <p>Ozveme se vám s cenou a volným termínem. Tohle jste poslali:</p>
+          <dl></dl>
+          <p class="lf-demo" hidden>Tohle je ukázka webu. Poptávka se nikam neodeslala.</p>
+        </div>

@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sádrokarton a podlahy Teplice a Ústecký kraj | J plus R stav</title>
+<title>Sádrokarton a podlahy Teplice, Ústecký kraj | J plus R stav</title>
 <meta name="description" content="Sádrokartonové příčky, podhledy, předstěny a podkroví. Plovoucí a vinylové podlahy včetně vyrovnání podkladu. Stavební firma z Bystřan u Teplic, od roku 2003.">
+<meta name="robots" content="noindex">
 <meta property="og:type" content="website">
 <meta property="og:title" content="J plus R stav: sádrokarton a podlahy v Ústeckém kraji">
 <meta property="og:description" content="Příčky, podhledy, předstěny, podkroví a nové podlahy. Pošlete poptávku nebo zavolejte.">
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<!-- <link rel="canonical" href="https://www.DOMENA-KLIENTA.cz/"> -->
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#e4e5e1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css">
+<meta name="theme-color" content="#f8f6f2">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@300,400,500&display=swap">
+<link rel="stylesheet" href="leadform/leadform.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -31,145 +31,358 @@
   "image": "share.jpg"
 }
 </script>
+<style>
+:root {
+  --bg: #f8f6f2;
+  --ink: #16151c;
+  --mute: #5f5b55;
+  --soft: #9a958d;
+  --sand: #dcd3c5;
+  --sand-2: #ede7dd;
+  --card: #fff;
+  --line: rgba(22, 21, 28, .12);
+  --w: 1280px;
+  --pad: clamp(20px, 3.6vw, 56px);
+  --f: "Switzer", "Helvetica Neue", Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--f); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+figure { margin: 0; }
+a { color: inherit; }
+h1, h2, h3 { margin: 0; font-weight: 300; text-wrap: balance; }
+p { margin: 0; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.wrap { max-width: var(--w); margin: 0 auto; padding: 0 var(--pad); }
+.skip { position: absolute; left: 12px; top: -60px; z-index: 60; background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 100px; }
+.skip:focus { top: 12px; }
+
+/* type */
+.h2 { font-size: clamp(2.1rem, 3.4vw, 3rem); line-height: 1.08; letter-spacing: -0.03em; }
+.lead { color: var(--mute); font-size: 1.05rem; max-width: 34em; }
+.tag { display: inline-flex; align-items: center; gap: 10px; font-size: .85rem; color: var(--mute); margin-bottom: 20px; }
+.tag::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+/* buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; padding: 0 30px; border-radius: 100px; border: 1px solid transparent; font: 500 .95rem/1 var(--f); text-decoration: none; cursor: pointer; transition: background-color .2s, color .2s, border-color .2s; }
+.btn--dark { background: var(--ink); color: #fff; }
+.btn--dark:hover { background: #2c2b33; }
+.btn--light { background: #fff; color: var(--ink); }
+.btn--light:hover { background: var(--sand-2); }
+.btn--line { border-color: var(--line); color: var(--ink); }
+.btn--line:hover { border-color: var(--ink); }
+.btn--glass { border-color: rgba(255, 255, 255, .45); color: #fff; }
+.btn--glass:hover { background: rgba(255, 255, 255, .12); }
+.more { display: inline-block; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.more:hover { text-decoration-thickness: 2px; }
+
+/* nav */
+.nav { position: sticky; top: 0; z-index: 40; background: rgba(248, 246, 242, .9); backdrop-filter: blur(10px); }
+.nav__in { display: flex; align-items: center; gap: 32px; height: 76px; padding: 0 var(--pad); }
+.logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 500; font-size: .9rem; letter-spacing: .14em; }
+.logo b { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px; background: var(--ink); color: #fff; font-size: .72rem; letter-spacing: 0; font-weight: 500; }
+.menu { display: flex; gap: 30px; margin-left: auto; font-size: .92rem; }
+.menu a { text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent; }
+.menu a:hover { border-color: var(--ink); }
+.nav .btn { min-height: 46px; padding: 0 24px; }
+
+/* hero */
+.hero { position: relative; margin: 0 12px; border-radius: 28px; overflow: hidden; min-height: min(calc(100svh - 88px), 860px); display: flex; align-items: flex-end; color: #fff; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% 40%; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14, 13, 18, .72) 0%, rgba(14, 13, 18, .35) 50%, rgba(14, 13, 18, .1) 100%), linear-gradient(0deg, rgba(14, 13, 18, .55), transparent 55%); }
+.hero__in { position: relative; z-index: 1; width: 100%; display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; padding: clamp(28px, 4vw, 56px); }
+.hero__text { max-width: 820px; }
+.hero .tag { color: rgba(255, 255, 255, .8); }
+.hero h1 { font-size: clamp(3rem, 7.2vw, 6.6rem); line-height: .96; letter-spacing: -0.045em; }
+.hero__p { margin-top: 24px; max-width: 32em; color: rgba(255, 255, 255, .8); font-size: 1.05rem; }
+.hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.float { flex: none; width: 300px; padding: 22px; border-radius: 20px; background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .25); backdrop-filter: blur(14px); }
+.float small { display: block; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .75); }
+.float a { display: block; margin-top: 8px; font-size: 1.7rem; font-weight: 300; letter-spacing: -0.02em; text-decoration: none; }
+.float p { margin-top: 6px; font-size: .9rem; color: rgba(255, 255, 255, .8); }
+@media (prefers-reduced-motion: no-preference) {
+  .hero__text, .float { animation: rise .9s cubic-bezier(.2, .7, .2, 1) both; }
+  .float { animation-delay: .25s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+}
+
+/* strip */
+.strip { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 44px; padding: 30px var(--pad); font-size: clamp(1.15rem, 1.9vw, 1.6rem); font-weight: 300; letter-spacing: -0.01em; border-bottom: 1px solid var(--line); }
+.strip span { display: inline-flex; align-items: center; gap: 44px; }
+.strip span + span::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--soft); }
+.strip { gap: 12px 0; }
+.strip span + span { margin-left: 44px; }
+
+/* section head: h2 left, text right */
+.sec { padding: clamp(80px, 9vw, 130px) 0; }
+.head { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px 80px; align-items: end; margin-bottom: 56px; }
+.head .lead + .btn, .head .lead + .more { margin-top: 24px; }
+
+/* services */
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.card { background: var(--card); border-radius: 24px; padding: 14px 14px 30px; display: flex; flex-direction: column; }
+.card figure { border-radius: 16px; overflow: hidden; aspect-ratio: 16 / 10; background: var(--sand); }
+.card figure img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.card:hover figure img { transform: scale(1.03); }
+.card h3 { margin: 26px 16px 0; font-size: 1.65rem; letter-spacing: -0.02em; line-height: 1.2; font-weight: 400; }
+.card p { margin: 10px 16px 0; color: var(--mute); max-width: 34em; }
+.card ul { list-style: none; margin: 18px 16px 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.card li { padding: 6px 14px; border-radius: 100px; background: var(--bg); font-size: .88rem; }
+.card .more { margin: auto 16px 0; padding-top: 26px; align-self: flex-start; }
+
+/* why: dark panel */
+.dark { margin: 0 12px; border-radius: 28px; background: var(--ink); color: #fff; }
+.dark .tag { color: rgba(255, 255, 255, .62); }
+.dark .lead { color: rgba(255, 255, 255, .62); }
+.why { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 80px; align-items: start; }
+.why figure { margin-top: 40px; border-radius: 20px; overflow: hidden; aspect-ratio: 4 / 3; }
+.why figure img { width: 100%; height: 100%; object-fit: cover; }
+.facts { list-style: none; margin: 0; padding: 0; }
+.facts li { padding: 30px 0; border-top: 1px solid rgba(255, 255, 255, .14); }
+.facts li:last-child { border-bottom: 1px solid rgba(255, 255, 255, .14); }
+.facts strong { display: block; font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-weight: 300; letter-spacing: -0.02em; line-height: 1.15; }
+.facts span { display: block; margin-top: 8px; color: rgba(255, 255, 255, .62); max-width: 30em; }
+
+/* process */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: s; }
+.steps li { counter-increment: s; background: var(--card); border-radius: 24px; padding: 30px 26px 34px; min-height: 280px; display: flex; flex-direction: column; }
+.steps li::before { content: "0" counter(s); font-size: 3rem; font-weight: 300; letter-spacing: -0.04em; color: var(--soft); line-height: 1; }
+.steps h3 { margin-top: auto; padding-top: 40px; font-size: 1.35rem; font-weight: 400; letter-spacing: -0.015em; line-height: 1.2; }
+.steps p { margin-top: 10px; color: var(--mute); font-size: .95rem; }
+
+/* area */
+.towns { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.towns li { padding: 12px 22px; border-radius: 100px; border: 1px solid var(--line); font-size: 1.1rem; font-weight: 300; }
+.towns li.home { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+/* faq */
+.faq { display: grid; grid-template-columns: .85fr 1.15fr; gap: 40px 80px; }
+.faq__list { border-top: 1px solid var(--line); }
+details { border-bottom: 1px solid var(--line); }
+summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 76px; padding: 18px 0; font-size: 1.15rem; letter-spacing: -0.01em; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: linear-gradient(var(--ink), var(--ink)) center / 12px 1px no-repeat, linear-gradient(var(--ink), var(--ink)) center / 1px 12px no-repeat; transition: transform .25s ease; }
+details[open] summary::after { transform: rotate(45deg); }
+details p { padding: 0 60px 24px 0; color: var(--mute); max-width: 40em; }
+
+/* order: sand panel */
+.sand { margin: 0 12px; border-radius: 28px; background: var(--sand-2); }
+.order { display: grid; grid-template-columns: .9fr 1.1fr; gap: 40px 64px; align-items: start; }
+.order__side figure { margin-top: 36px; border-radius: 20px; overflow: hidden; aspect-ratio: 4 / 3; }
+.order__side figure img { width: 100%; height: 100%; object-fit: cover; }
+.order__tel { display: inline-block; margin-top: 28px; font-size: clamp(1.6rem, 2.4vw, 2.1rem); font-weight: 300; letter-spacing: -0.02em; text-decoration: none; border-bottom: 1px solid var(--ink); }
+.formcard { background: var(--card); border-radius: 24px; padding: clamp(22px, 3vw, 40px); }
+.lf { --lf-ink: #16151c; --lf-muted: #5f5b55; --lf-line: #d9d3c9; --lf-accent: #16151c; --lf-accent-ink: #fff; --lf-radius: 14px; --lf-gap: 22px; }
+.lf-submit, .lf .lf-chip span { border-radius: 100px !important; }
+
+/* footer */
+.foot { margin: 12px; border-radius: 28px; background: var(--ink); color: #fff; overflow: hidden; }
+.foot__top { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; padding-top: 72px; padding-bottom: 56px; }
+.foot__top p { color: rgba(255, 255, 255, .62); max-width: 26em; }
+.foot__top h3 { font-size: .8rem; font-weight: 400; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .45); margin-bottom: 14px; }
+.foot__top ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; color: rgba(255, 255, 255, .8); }
+.foot__top a { text-decoration: none; }
+.foot__top a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.foot__contact { border-top: 1px solid rgba(255, 255, 255, .14); border-bottom: 1px solid rgba(255, 255, 255, .14); padding: 40px var(--pad); text-align: center; display: grid; gap: 4px; }
+.foot__contact a { font-size: clamp(1.6rem, 3.4vw, 2.6rem); font-weight: 300; letter-spacing: -0.03em; text-decoration: none; }
+.foot__contact a:hover { text-decoration: underline; text-underline-offset: 8px; text-decoration-thickness: 1px; }
+.foot__base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 24px; padding-bottom: 24px; font-size: .85rem; color: rgba(255, 255, 255, .5); }
+.foot__base a { color: rgba(255, 255, 255, .7); }
+
+.dock, .nav__tel { display: none; }
+
+@media (max-width: 1080px) {
+  .menu { display: none; }
+  .nav .btn--dark { margin-left: auto; }
+  .hero__in { flex-direction: column; align-items: flex-start; }
+  .float { width: 100%; max-width: 420px; }
+  .steps { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 820px) {
+  .head, .why, .faq, .order { grid-template-columns: 1fr; }
+  .head { margin-bottom: 40px; }
+  .cards { grid-template-columns: 1fr; }
+  .foot__top { grid-template-columns: 1fr 1fr; }
+  .foot__top > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  body { padding-bottom: 80px; }
+  .nav__in { height: 64px; }
+  .nav .btn--dark { display: none; }
+  .nav .nav__tel { display: inline-flex; margin-left: auto; min-height: 46px; padding: 0 18px; }
+  .foot__contact a { display: block; padding: 6px 0; font-size: 1.6rem; }
+  .foot__base a { display: inline-flex; align-items: center; min-height: 44px; }
+  .sec { padding: 64px 0; }
+  .head { gap: 20px; margin-bottom: 32px; }
+  .h2 { font-size: 2rem; }
+  .card { padding: 10px 10px 24px; border-radius: 20px; }
+  .card h3 { margin: 20px 12px 0; font-size: 1.4rem; }
+  .card p, .card ul { margin-left: 12px; margin-right: 12px; }
+  .card .more { margin-left: 12px; padding-top: 20px; min-height: 44px; display: inline-flex; align-items: center; }
+  .why figure { display: none; }
+  .order__side figure { display: none; }
+  .order__tel { margin-top: 20px; }
+  .formcard { padding: 22px 18px; }
+  .towns li { padding: 10px 18px; font-size: 1rem; }
+  summary { font-size: 1.05rem; }
+  .logo { font-size: .8rem; }
+  .hero { margin: 0 8px; border-radius: 22px; min-height: calc(100svh - 150px); }
+  .hero h1 { font-size: clamp(2.6rem, 12.5vw, 3.4rem); }
+  .hero__cta .btn { flex: 1 1 100%; }
+  .float { display: none; }
+  .strip { justify-content: flex-start; gap: 8px 0; font-size: 1.1rem; }
+  .strip { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; padding: 22px 20px; }
+  .strip span + span { margin-left: 0; }
+  .strip span + span::before { display: none; }
+  .dark, .sand { margin: 0 8px; border-radius: 22px; }
+  .steps { grid-template-columns: 1fr; }
+  .steps li { min-height: 0; }
+  .steps h3 { padding-top: 28px; }
+  details p { padding-right: 0; }
+  .order .btn { width: 100%; }
+  .foot { margin: 8px; border-radius: 22px; }
+  .foot__top { grid-template-columns: 1fr; padding-top: 48px; }
+  .dock { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: rgba(248, 246, 242, .95); backdrop-filter: blur(10px); border-top: 1px solid var(--line); }
+  .dock .btn { min-height: 50px; padding: 0 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#obsah">Přeskočit na obsah</a>
 
-<header class="top">
-  <div class="top__in">
-    <a class="logo" href="#" aria-label="J plus R stav, úvod">
-      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="#26292d"/><path d="M6 27h28" stroke="#22c55e" stroke-width="2"/><text x="20" y="22" text-anchor="middle" font-family="Archivo, sans-serif" font-weight="800" font-size="14" fill="#fff">J+R</text></svg>
-      <span>J plus R stav</span>
-    </a>
+<header class="nav">
+  <div class="nav__in">
+    <a class="logo" href="#" aria-label="J plus R stav, úvod"><b aria-hidden="true">J+R</b>J PLUS R STAV</a>
     <nav class="menu" aria-label="Hlavní">
-      <a href="#sadrokarton">Sádrokarton</a>
-      <a href="#podlahy">Podlahy</a>
+      <a href="#sluzby">Služby</a>
+      <a href="#proc">Proč my</a>
       <a href="#postup">Postup</a>
       <a href="#oblast">Kde pracujeme</a>
       <a href="#dotazy">Dotazy</a>
     </nav>
-    <a class="btn btn--tel" href="tel:+420602295845">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="currentColor"/></svg>
-      602 295 845
-    </a>
+    <a class="btn btn--dark" href="#poptavka">Poslat poptávku</a>
+    <a class="btn btn--line nav__tel" href="tel:+420602295845">602 295 845</a>
   </div>
 </header>
 
 <main id="obsah">
 
   <section class="hero" aria-labelledby="hero-h">
+    <img src="img/photo-hf-hero-1872.webp" srcset="img/photo-hf-hero-960.webp 960w, img/photo-hf-hero-1280.webp 1280w, img/photo-hf-hero-1872.webp 1872w" sizes="100vw" width="1872" height="1248" alt="Montážník šroubuje sádrokartonovou desku na ocelové profily nové příčky" fetchpriority="high">
     <div class="hero__in">
       <div class="hero__text">
-        <h1 id="hero-h">Sádrokarton a&nbsp;podlahy na Teplicku a&nbsp;v&nbsp;celém Ústeckém kraji</h1>
-        <p class="hero__lead">Stavíme příčky, podhledy a předstěny, obkládáme podkroví a pokládáme plovoucí a vinylové podlahy. V bytech i rodinných domech, od roku 2003.</p>
-        <ul class="facts">
-          <li><strong>od 2003</strong> stavební firma z Bystřan u Teplic</li>
-          <li><strong>celý kraj</strong> Teplice, Ústí, Most, Děčín a okolí</li>
-          <li><strong>cena předem</strong> nabídku pošleme po prohlídce</li>
-        </ul>
-      </div>
-
-      <form class="quick" id="quick" novalidate data-form="rychla">
-        <h2 class="quick__h">Chcete cenovou nabídku?</h2>
-        <p class="quick__p">Vyplňte tři údaje. Zavoláme vám a domluvíme prohlídku.</p>
-        <fieldset class="chips">
-          <legend>Co potřebujete</legend>
-          <label><input type="radio" name="sluzba" value="Příčka"><span>Příčka</span></label>
-          <label><input type="radio" name="sluzba" value="Podhled"><span>Podhled</span></label>
-          <label><input type="radio" name="sluzba" value="Předstěna"><span>Předstěna</span></label>
-          <label><input type="radio" name="sluzba" value="Podkroví"><span>Podkroví</span></label>
-          <label><input type="radio" name="sluzba" value="Podlaha"><span>Podlaha</span></label>
-          <label><input type="radio" name="sluzba" value="Něco jiného"><span>Něco jiného</span></label>
-          <p class="err" data-err="sluzba">Vyberte, co potřebujete.</p>
-        </fieldset>
-        <div class="row2">
-          <div class="field">
-            <label for="q-obec">Obec</label>
-            <input id="q-obec" name="obec" autocomplete="address-level2" required placeholder="např. Teplice">
-            <p class="err" data-err="obec">Napište obec, kde se bude stavět.</p>
-          </div>
-          <div class="field">
-            <label for="q-tel">Telefon</label>
-            <input id="q-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required placeholder="777 123 456">
-            <p class="err" data-err="telefon">Napište telefon, ať vám můžeme zavolat.</p>
-          </div>
+        <p class="tag">Bystřany u Teplic, od roku 2003</p>
+        <h1 id="hero-h">Sádrokarton a podlahy v Ústeckém kraji</h1>
+        <p class="hero__p">Stavíme příčky, podhledy a předstěny, obkládáme podkroví a pokládáme plovoucí a vinylové podlahy. V bytech i rodinných domech.</p>
+        <div class="hero__cta">
+          <a class="btn btn--light" href="#poptavka">Poslat poptávku</a>
+          <a class="btn btn--glass" href="#sluzby">Prohlédnout služby</a>
         </div>
-        <button class="btn btn--go" type="submit">Chci cenovou nabídku</button>
-        <p class="quick__alt">Raději voláte? <a href="tel:+420602295845">602 295 845</a></p>
-        <div class="sent" role="status" hidden></div>
-      </form>
+      </div>
+      <aside class="float" aria-label="Telefon">
+        <small>Raději voláte?</small>
+        <a href="tel:+420602295845">602 295 845</a>
+        <p>Domluvíme prohlídku a pošleme cenovou nabídku.</p>
+      </aside>
     </div>
   </section>
 
-  <figure class="band">
-    <div class="laser" aria-hidden="true"><span class="laser__dot"></span><span class="laser__line"></span></div>
-    <img src="assets/img/photo-hf-hero-1872.webp" srcset="assets/img/photo-hf-hero-500.webp 500w, assets/img/photo-hf-hero-960.webp 960w, assets/img/photo-hf-hero-1280.webp 1280w, assets/img/photo-hf-hero-1872.webp 1872w" sizes="100vw" width="1872" height="1248" alt="Montážník šroubuje sádrokartonovou desku na ocelové profily nové příčky" decoding="async">
-  </figure>
+  <div class="strip" aria-label="Co děláme">
+    <span>Sádrokarton</span><span>Podlahy</span><span>Od roku 2003</span><span>Celý Ústecký kraj</span>
+  </div>
 
-  <section class="svc" id="sadrokarton" aria-labelledby="sdk-h">
-    <div class="svc__in">
-      <div class="svc__head">
-        <h2 id="sdk-h">Sádrokarton</h2>
-        <p>Rozdělíme místnost, snížíme strop nebo schováme rozvody za novou stěnu. Desky montujeme na ocelové profily, spáry tmelíme a připravíme k malování.</p>
+  <section class="sec" id="sluzby" aria-labelledby="sluzby-h">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="tag">Služby</p>
+          <h2 class="h2" id="sluzby-h">Nové stěny, stropy a podlahy pro byty i rodinné domy.</h2>
+        </div>
+        <div>
+          <p class="lead">Rozdělíme místnost, snížíme strop, obložíme podkroví a položíme novou podlahu. Stěny i podlahu uděláme v jednom termínu, nemusíte shánět dvě firmy.</p>
+          <a class="btn btn--line" href="#poptavka">Poptat práci</a>
+        </div>
       </div>
-      <figure class="svc__img svc__img--tall">
-        <img src="assets/img/photo-hf-strop-1280.webp" srcset="assets/img/photo-hf-strop-500.webp 500w, assets/img/photo-hf-strop-740.webp 740w, assets/img/photo-hf-strop-960.webp 960w, assets/img/photo-hf-strop-1280.webp 1280w" sizes="(max-width: 860px) 100vw, 40vw" width="1280" height="1600" alt="Bílý sádrokartonový podhled se sníženým rámem a bodovými světly" loading="lazy" decoding="async">
-      </figure>
-      <dl class="spec">
-        <div><dt>Příčky</dt><dd>Nová stěna z profilů a desek. S minerální vatou uvnitř tlumí hluk mezi místnostmi.</dd><a class="ask" href="#poptavka" data-pick="Příčka">Poptat příčku</a></div>
-        <div><dt>Podhledy</dt><dd>Rovný nebo snížený strop. Schová rozvody a připraví místo pro bodová světla.</dd><a class="ask" href="#poptavka" data-pick="Podhled">Poptat podhled</a></div>
-        <div><dt>Předstěny</dt><dd>Obklad zdi, za kterým zmizí trubky a kabely. Hodí se do koupelny, na WC i do kuchyně.</dd><a class="ask" href="#poptavka" data-pick="Předstěna">Poptat předstěnu</a></div>
-        <div><dt>Podkroví</dt><dd>Obklad šikmin a stropu pod střechou včetně izolace. Z půdy uděláme obytný pokoj.</dd><a class="ask" href="#poptavka" data-pick="Podkroví">Poptat podkroví</a></div>
-      </dl>
+
+      <div class="cards">
+        <article class="card">
+          <figure><img src="img/photo-hf-material-1100.webp" srcset="img/photo-hf-material-500.webp 500w, img/photo-hf-material-1100.webp 1100w" sizes="(max-width: 820px) 100vw, 620px" width="1100" height="826" alt="Sádrokartonové desky, papírová výztužná páska, stěrka a svinovací metr" loading="lazy" decoding="async"></figure>
+          <h3>Příčky a předstěny</h3>
+          <p>Nová stěna z ocelových profilů a desek, s minerální vatou proti hluku. Předstěna schová trubky a kabely v koupelně, na WC i v kuchyni.</p>
+          <ul><li>Příčky se dveřmi</li><li>Akustické příčky</li><li>Předstěny</li></ul>
+          <a class="more" href="#poptavka" data-pick="Příčka">Poptat příčku</a>
+        </article>
+        <article class="card">
+          <figure><img src="img/photo-hf-strop-960.webp" srcset="img/photo-hf-strop-500.webp 500w, img/photo-hf-strop-740.webp 740w, img/photo-hf-strop-960.webp 960w, img/photo-hf-strop-1280.webp 1280w" sizes="(max-width: 820px) 100vw, 620px" width="1280" height="1600" alt="Bílý sádrokartonový podhled se sníženým rámem a bodovými světly" loading="lazy" decoding="async" style="object-position: 50% 30%"></figure>
+          <h3>Podhledy</h3>
+          <p>Rovný nebo snížený strop. Schová rozvody, srovná starý strop a připraví místo pro bodová světla.</p>
+          <ul><li>Rovné podhledy</li><li>Snížené rámy</li><li>Otvory pro světla</li></ul>
+          <a class="more" href="#poptavka" data-pick="Podhled">Poptat podhled</a>
+        </article>
+        <article class="card">
+          <figure><img src="img/photo-hf-podkrovi-960.webp" srcset="img/photo-hf-podkrovi-500.webp 500w, img/photo-hf-podkrovi-740.webp 740w, img/photo-hf-podkrovi-960.webp 960w" sizes="(max-width: 820px) 100vw, 620px" width="1280" height="854" alt="Podkroví při montáži: šikminy obložené sádrokartonem a izolace" loading="lazy" decoding="async"></figure>
+          <h3>Podkroví</h3>
+          <p>Obložíme šikminy a strop pod střechou včetně izolace. Z půdy uděláme obytný pokoj.</p>
+          <ul><li>Šikminy</li><li>Izolace</li><li>Stropy pod střechou</li></ul>
+          <a class="more" href="#poptavka" data-pick="Podkroví">Poptat podkroví</a>
+        </article>
+        <article class="card">
+          <figure><img src="img/photo-hf-vinyl-960.webp" srcset="img/photo-hf-vinyl-500.webp 500w, img/photo-hf-vinyl-740.webp 740w, img/photo-hf-vinyl-960.webp 960w, img/photo-hf-vinyl-1280.webp 1280w" sizes="(max-width: 820px) 100vw, 620px" width="1280" height="1600" alt="Pokládka zámkové vinylové podlahy v odstínu světlého dubu" loading="lazy" decoding="async"></figure>
+          <h3>Podlahy</h3>
+          <p>Změříme a vyrovnáme podklad, položíme podlahu a osadíme lišty a přechody mezi místnostmi.</p>
+          <ul><li>Plovoucí podlahy</li><li>Vinylové podlahy</li><li>Vyrovnání podkladu</li></ul>
+          <a class="more" href="#poptavka" data-pick="Plovoucí podlaha">Poptat podlahu</a>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section class="svc svc--floor" id="podlahy" aria-labelledby="pod-h">
-    <div class="svc__in">
-      <div class="svc__head">
-        <h2 id="pod-h">Podlahy</h2>
-        <p>Změříme podklad, vyrovnáme ho a položíme novou podlahu. Na závěr osadíme lišty a přechody mezi místnostmi.</p>
+  <section class="dark sec" id="proc" aria-labelledby="proc-h">
+    <div class="wrap why">
+      <div>
+        <p class="tag">Proč J plus R stav</p>
+        <h2 class="h2" id="proc-h">Jedna firma na stěny, stropy i podlahy.</h2>
+        <p class="lead" style="margin-top:20px">Sádrokarton a podlahy na sebe navazují. Když je dělá jedna firma, nečekáte na druhou partu a víte, koho se ptát.</p>
+        <figure><img src="img/photo-u-parket-1066.webp" srcset="img/photo-u-parket-500.webp 500w, img/photo-u-parket-1066.webp 1066w" sizes="(max-width: 820px) 100vw, 560px" width="1066" height="1332" alt="Dřevěná podlaha skládaná do stromečku" loading="lazy" decoding="async"></figure>
       </div>
-      <dl class="spec">
-        <div><dt>Plovoucí podlahy</dt><dd>Laminát a dřevěné desky na podložce, bez lepení k podkladu.</dd><a class="ask" href="#poptavka" data-pick="Podlaha">Poptat podlahu</a></div>
-        <div><dt>Vinylové podlahy</dt><dd>Zámkový nebo lepený vinyl. Nevadí mu voda, proto se hodí do kuchyně, předsíně i koupelny.</dd><a class="ask" href="#poptavka" data-pick="Podlaha">Poptat vinyl</a></div>
-        <div><dt>Vyrovnání podkladu</dt><dd>Nivelační stěrka pod novou podlahu, aby ležela rovně a nevrzala.</dd><a class="ask" href="#poptavka" data-pick="Vyrovnání podkladu">Poptat vyrovnání</a></div>
-      </dl>
-      <div class="pair">
-        <figure class="svc__img"><img src="assets/img/photo-hf-vinyl-960.webp" srcset="assets/img/photo-hf-vinyl-500.webp 500w, assets/img/photo-hf-vinyl-740.webp 740w, assets/img/photo-hf-vinyl-960.webp 960w, assets/img/photo-hf-vinyl-1280.webp 1280w" sizes="(max-width: 860px) 50vw, 24vw" width="1280" height="1600" alt="Pokládka zámkové vinylové podlahy v odstínu světlého dubu" loading="lazy" decoding="async"></figure>
-        <figure class="svc__img svc__img--low"><img src="assets/img/photo-u-parket-1066.webp" srcset="assets/img/photo-u-parket-500.webp 500w, assets/img/photo-u-parket-1066.webp 1066w" sizes="(max-width: 860px) 50vw, 24vw" width="1066" height="1332" alt="Dřevěná podlaha skládaná do stromečku" loading="lazy" decoding="async"></figure>
-      </div>
+      <ul class="facts">
+        <li><strong>Od roku 2003</strong><span>Firma J plus R stav s.r.o. sídlí v Bystřanech u Teplic.</span></li>
+        <li><strong>Sádrokarton i podlahy</strong><span>Příčky, podhledy, předstěny a podkroví. Plovoucí a vinylové podlahy včetně vyrovnání podkladu.</span></li>
+        <li><strong>Celý Ústecký kraj</strong><span>Teplicko, Ústí nad Labem, Most, Chomutov, Děčín, Litoměřice i Louny.</span></li>
+        <li><strong>Cena po prohlídce</strong><span>Místnost nejdřív zaměříme. Potom pošleme cenu za práci i materiál.</span></li>
+      </ul>
     </div>
   </section>
 
-  <section class="steps" id="postup" aria-labelledby="postup-h">
-    <div class="steps__in">
-      <h2 id="postup-h">Jak zakázka probíhá</h2>
-      <ol>
-        <li>
-          <figure><img src="assets/img/photo-u-pokoj-740.webp" srcset="assets/img/photo-u-pokoj-500.webp 500w, assets/img/photo-u-pokoj-740.webp 740w, assets/img/photo-u-pokoj-960.webp 960w" sizes="(max-width: 860px) 100vw, 30vw" width="1280" height="854" alt="Prázdný pokoj s dřevěnou podlahou a velkými okny před úpravou" loading="lazy" decoding="async"></figure>
-          <h3>Prohlídka a cenová nabídka</h3>
-          <p>Přijedeme, místnost zaměříme a domluvíme materiál. Potom pošleme cenu za práci i materiál.</p>
-        </li>
-        <li>
-          <figure><img src="assets/img/photo-hf-podkrovi-740.webp" srcset="assets/img/photo-hf-podkrovi-500.webp 500w, assets/img/photo-hf-podkrovi-740.webp 740w, assets/img/photo-hf-podkrovi-960.webp 960w" sizes="(max-width: 860px) 100vw, 30vw" width="1280" height="854" alt="Podkroví při montáži: šikminy obložené sádrokartonem a izolace" loading="lazy" decoding="async"></figure>
-          <h3>Montáž v domluvený termín</h3>
-          <p>Postavíme konstrukci a desky, nebo připravíme podklad a položíme podlahu. Po práci uklidíme.</p>
-        </li>
-        <li>
-          <figure><img src="assets/img/photo-hf-hotovo-740.webp" srcset="assets/img/photo-hf-hotovo-500.webp 500w, assets/img/photo-hf-hotovo-740.webp 740w, assets/img/photo-hf-hotovo-960.webp 960w" sizes="(max-width: 860px) 100vw, 30vw" width="1280" height="854" alt="Hotový pokoj se světlou podlahou a hladkými bílými stěnami" loading="lazy" decoding="async"></figure>
-          <h3>Předání hotové práce</h3>
-          <p>Hotovou práci spolu projdeme. Místnost předáme připravenou k malování nebo k nastěhování.</p>
-        </li>
+  <section class="sec" id="postup" aria-labelledby="postup-h">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="tag">Postup</p>
+          <h2 class="h2" id="postup-h">Od první zprávy po hotovou místnost.</h2>
+        </div>
+        <p class="lead">Čtyři kroky. U každého víte, co bude dál a kdy.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Poptávka</h3><p>Napíšete nebo zavoláte, co potřebujete a kde. Fotka místnosti pomůže.</p></li>
+        <li><h3>Prohlídka</h3><p>Přijedeme, místnost zaměříme, zkontrolujeme podklad a probereme materiál.</p></li>
+        <li><h3>Cenová nabídka</h3><p>Pošleme cenu za práci i materiál a domluvíme termín.</p></li>
+        <li><h3>Montáž a předání</h3><p>Postavíme, položíme, uklidíme. Hotovou práci spolu projdeme.</p></li>
       </ol>
     </div>
   </section>
 
-  <section class="area" id="oblast" aria-labelledby="oblast-h">
-    <div class="area__in">
+  <section class="sec" id="oblast" aria-labelledby="oblast-h" style="padding-top:0">
+    <div class="wrap head" style="margin-bottom:0;align-items:start">
       <div>
-        <h2 id="oblast-h">Kde pracujeme</h2>
-        <p>Sídlíme v Bystřanech u Teplic. Zakázky bereme v celém Ústeckém kraji. Nenajdete svou obec? Napište nám, kam potřebujete přijet.</p>
+        <p class="tag">Kde pracujeme</p>
+        <h2 class="h2" id="oblast-h">Teplicko a celý Ústecký kraj.</h2>
+        <p class="lead" style="margin-top:20px">Sídlíme v Bystřanech u Teplic. Nenajdete svou obec? Napište nám, kam potřebujete přijet.</p>
       </div>
       <ul class="towns">
         <li class="home">Bystřany</li><li>Teplice</li><li>Bílina</li><li>Duchcov</li><li>Krupka</li><li>Ústí nad Labem</li>
@@ -178,9 +391,12 @@
     </div>
   </section>
 
-  <section class="faq" id="dotazy" aria-labelledby="dotazy-h">
-    <div class="faq__in">
-      <h2 id="dotazy-h">Časté dotazy</h2>
+  <section class="sec" id="dotazy" aria-labelledby="dotazy-h" style="padding-top:0">
+    <div class="wrap faq">
+      <div>
+        <p class="tag">Dotazy</p>
+        <h2 class="h2" id="dotazy-h">Na co se lidé ptají nejčastěji.</h2>
+      </div>
       <div class="faq__list">
         <details>
           <summary>Co potřebujete vědět, abyste poslali cenu?</summary>
@@ -188,117 +404,160 @@
         </details>
         <details>
           <summary>Udrží sádrokartonová stěna poličku nebo kuchyňskou linku?</summary>
-          <p>Ano, když o zátěži víme předem. Do míst, kam půjde polička, linka nebo televize, vložíme do stěny výztuhu z dřevěné nebo OSB desky.</p>
+          <p>Ano, když o zátěži víme předem. Do míst, kam půjde polička, linka nebo televize, vložíme do stěny výztuhu.</p>
         </details>
         <details>
           <summary>Musí se před pokládkou podlahy vyrovnat podklad?</summary>
-          <p>Když je podklad nerovný, ano. Plovoucí ani vinylová podlaha nerovnosti neschová, časem by vrzala nebo se rozjížděla v zámcích. Podklad změříme při prohlídce a vyrovnání zahrneme do nabídky.</p>
-        </details>
-        <details>
-          <summary>Jak dlouho trvá pokládka podlahy v pokoji?</summary>
-          <p>Samotná pokládka v běžném pokoji obvykle trvá jeden den. Když podklad vyrovnáváme stěrkou, musí nejdřív vyschnout. Přesný harmonogram dostanete s nabídkou.</p>
+          <p>Když je podklad nerovný, ano. Plovoucí ani vinylová podlaha nerovnosti neschová a časem by vrzala. Podklad změříme při prohlídce a vyrovnání zahrneme do nabídky.</p>
         </details>
         <details>
           <summary>Můžete udělat sádrokarton i podlahu najednou?</summary>
-          <p>Ano. Při rekonstrukci podkroví nebo pokoje uděláme stěny, strop i podlahu v jednom termínu, takže nemusíte shánět dvě firmy.</p>
+          <p>Ano. Při rekonstrukci pokoje nebo podkroví uděláme stěny, strop i podlahu v jednom termínu.</p>
         </details>
       </div>
     </div>
   </section>
 
-  <section class="order" id="poptavka" aria-labelledby="poptavka-h">
-    <div class="order__in">
-      <form class="full" id="full" novalidate data-form="poptavka">
-        <h2 id="poptavka-h">Poptávka</h2>
-        <p class="full__p">Čím víc toho napíšete, tím přesnější bude první odhad. Povinný je jen typ práce, obec a telefon.</p>
+  <section class="sand sec" id="poptavka" aria-labelledby="poptavka-h">
+    <div class="wrap order">
+      <div class="order__side">
+        <p class="tag">Poptávka</p>
+        <h2 class="h2" id="poptavka-h">Napište, co potřebujete. Cenu pošleme po prohlídce.</h2>
+        <p class="lead" style="margin-top:20px">Povinné je jen jméno, telefon a co potřebujete. Ozveme se a domluvíme prohlídku.</p>
+        <a class="order__tel" href="tel:+420602295845">602 295 845</a>
+        <figure><img src="img/photo-hf-hotovo-960.webp" srcset="img/photo-hf-hotovo-500.webp 500w, img/photo-hf-hotovo-960.webp 960w" sizes="(max-width: 820px) 100vw, 520px" width="960" height="640" alt="Hotový pokoj se světlou podlahou a hladkými bílými stěnami" loading="lazy" decoding="async"></figure>
+      </div>
 
-        <fieldset class="chips chips--multi">
-          <legend>Co potřebujete <span class="hint">(můžete vybrat víc)</span></legend>
-          <label><input type="checkbox" name="sluzba" value="Příčka"><span>Příčka</span></label>
-          <label><input type="checkbox" name="sluzba" value="Podhled"><span>Podhled</span></label>
-          <label><input type="checkbox" name="sluzba" value="Předstěna"><span>Předstěna</span></label>
-          <label><input type="checkbox" name="sluzba" value="Podkroví"><span>Podkroví</span></label>
-          <label><input type="checkbox" name="sluzba" value="Podlaha"><span>Podlaha</span></label>
-          <label><input type="checkbox" name="sluzba" value="Vyrovnání podkladu"><span>Vyrovnání podkladu</span></label>
-          <label><input type="checkbox" name="sluzba" value="Něco jiného"><span>Něco jiného</span></label>
-          <p class="err" data-err="sluzba">Vyberte aspoň jednu práci.</p>
-        </fieldset>
+      <div class="formcard">
+        <!-- Ukázka: bez data-endpoint se nic neodešle. Ostře: data-endpoint="https://api.web3forms.com/submit" + access_key. -->
+        <form class="lf" data-leadform data-endpoint="" data-done="#poptavka-hotovo" aria-labelledby="poptavka-h">
+          <input type="hidden" name="subject" value="Nová poptávka z webu J plus R stav">
+          <input class="lf-trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-        <div class="row3">
-          <div class="field">
-            <label for="f-plocha">Přibližná plocha</label>
-            <div class="unit"><input id="f-plocha" name="plocha" inputmode="decimal" placeholder="např. 18"><span>m²</span></div>
+          <fieldset class="lf-field" data-required data-summary="Práce">
+            <legend>Co potřebujete? <span class="lf-hint">Vyberte jednu nebo víc.</span></legend>
+            <div class="lf-chips">
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Příčka"><span>Příčka</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Podhled"><span>Podhled</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Předstěna"><span>Předstěna</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Podkroví"><span>Podkroví</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Plovoucí podlaha"><span>Plovoucí podlaha</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Vinylová podlaha"><span>Vinylová podlaha</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Vyrovnání podkladu"><span>Vyrovnání podkladu</span></label>
+              <label class="lf-chip"><input type="checkbox" name="sluzby" value="Nevím, poraďte"><span>Nevím, poraďte</span></label>
+            </div>
+            <p class="lf-error">Vyberte aspoň jednu práci.</p>
+          </fieldset>
+
+          <div class="lf-row">
+            <div class="lf-field" data-summary="Obec">
+              <label class="lf-label" for="lf-obec">Obec</label>
+              <input id="lf-obec" type="text" name="obec" autocomplete="address-level2" placeholder="např. Teplice">
+            </div>
+            <div class="lf-field" data-summary="Plocha">
+              <label class="lf-label" for="lf-plocha">Přibližná plocha <span class="lf-hint">v m²</span></label>
+              <input id="lf-plocha" type="text" name="plocha" inputmode="decimal" placeholder="např. 18">
+            </div>
           </div>
-          <div class="field">
-            <label for="f-obec">Obec</label>
-            <input id="f-obec" name="obec" autocomplete="address-level2" required>
-            <p class="err" data-err="obec">Napište obec, kde se bude stavět.</p>
+
+          <fieldset class="lf-field" data-summary="Termín">
+            <legend>Kdy se vám to hodí?</legend>
+            <div class="lf-chips">
+              <label class="lf-chip"><input type="radio" name="termin" value="Co nejdřív"><span>Co nejdřív</span></label>
+              <label class="lf-chip"><input type="radio" name="termin" value="Do 3 měsíců"><span>Do 3 měsíců</span></label>
+              <label class="lf-chip"><input type="radio" name="termin" value="Zatím zjišťuji cenu" checked><span>Zatím zjišťuji cenu</span></label>
+            </div>
+          </fieldset>
+
+          <div class="lf-field">
+            <span class="lf-label">Fotky místnosti <span class="lf-hint">Nepovinné. Podle fotek odhadneme cenu přesněji.</span></span>
+            <label class="lf-drop">
+              <input type="file" name="fotky" accept="image/*" multiple>
+              <strong>Přidat fotky</strong>
+              <span class="lf-hint">Přetáhněte je sem, nebo klepněte. Až 6 fotek.</span>
+            </label>
+            <ul class="lf-thumbs" aria-label="Přidané fotky"></ul>
           </div>
-          <div class="field">
-            <label for="f-kdy">Kdy</label>
-            <select id="f-kdy" name="kdy">
-              <option>Co nejdřív</option>
-              <option>Do měsíce</option>
-              <option>Do tří měsíců</option>
-              <option>Zatím zjišťuji cenu</option>
-            </select>
+
+          <div class="lf-row">
+            <div class="lf-field" data-required data-summary="Jméno">
+              <label class="lf-label" for="lf-jmeno">Jméno</label>
+              <input id="lf-jmeno" type="text" name="jmeno" autocomplete="name">
+              <p class="lf-error">Napište, jak vám máme říkat.</p>
+            </div>
+            <div class="lf-field" data-required data-summary="Telefon">
+              <label class="lf-label" for="lf-tel">Telefon</label>
+              <input id="lf-tel" type="tel" name="telefon" autocomplete="tel" inputmode="tel">
+              <p class="lf-error">Napište telefon, aspoň 9 číslic.</p>
+            </div>
           </div>
+
+          <div class="lf-field" data-summary="E-mail">
+            <label class="lf-label" for="lf-email">E-mail <span class="lf-hint">Nepovinné. Pošleme na něj nabídku.</span></label>
+            <input id="lf-email" type="email" name="email" autocomplete="email">
+            <p class="lf-error">E-mail nemá správný tvar, např. jan@seznam.cz.</p>
+          </div>
+
+          <div class="lf-field" data-summary="Poznámka">
+            <label class="lf-label" for="lf-pozn">Poznámka <span class="lf-hint">Nepovinné</span></label>
+            <textarea id="lf-pozn" name="poznamka" placeholder="Např. příčka mezi obývákem a dětským pokojem, se dveřmi, strop 2,6 m"></textarea>
+          </div>
+
+          <p class="lf-status" role="alert"></p>
+          <button class="lf-submit" type="submit">Odeslat poptávku</button>
+        </form>
+
+        <div class="lf-done" id="poptavka-hotovo" hidden>
+          <h3>Poptávka odeslaná</h3>
+          <p>Zavoláme vám a domluvíme prohlídku. Tohle jste poslali:</p>
+          <dl></dl>
+          <p class="lf-demo" hidden>Tohle je ukázka webu. Poptávka se nikam neodeslala.</p>
         </div>
-
-        <div class="field">
-          <label for="f-popis">Popis <span class="hint">(nepovinné)</span></label>
-          <textarea id="f-popis" name="popis" rows="4" placeholder="Např. příčka mezi obývákem a dětským pokojem, výška stropu 2,6 m, se dveřmi."></textarea>
-        </div>
-
-        <div class="row3">
-          <div class="field">
-            <label for="f-jmeno">Jméno</label>
-            <input id="f-jmeno" name="jmeno" autocomplete="name">
-          </div>
-          <div class="field">
-            <label for="f-tel">Telefon</label>
-            <input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required>
-            <p class="err" data-err="telefon">Napište telefon, ať vám můžeme zavolat.</p>
-          </div>
-          <div class="field">
-            <label for="f-mail">E-mail <span class="hint">(nepovinné)</span></label>
-            <input id="f-mail" name="email" type="email" autocomplete="email">
-            <p class="err" data-err="email">Tenhle e-mail nemá správný tvar.</p>
-          </div>
-        </div>
-
-        <button class="btn btn--go" type="submit">Odeslat poptávku</button>
-        <div class="sent" role="status" hidden></div>
-      </form>
-
-      <aside class="contact" aria-label="Kontakt">
-        <p class="contact__lead">Domluvit se dá i po telefonu</p>
-        <a class="contact__tel" href="tel:+420602295845">602 295 845</a>
-        <a class="contact__mail" href="mailto:renda.cajthaml@seznam.cz">renda.cajthaml@seznam.cz</a>
-        <p>Fotky místnosti můžete poslat e-mailem. Pomůžou nám s prvním odhadem.</p>
-        <dl class="contact__co">
-          <div><dt>Firma</dt><dd>J plus R stav s.r.o.</dd></div>
-          <div><dt>Sídlo</dt><dd>Bystřany, okres Teplice</dd></div>
-          <div><dt>IČO</dt><dd>25479521</dd></div>
-        </dl>
-      </aside>
+      </div>
     </div>
   </section>
 
 </main>
 
 <footer class="foot">
-  <div class="foot__in">
-    <p>© 2026 J plus R stav s.r.o., Bystřany u Teplic</p>
-    <p class="foot__links"><a href="#sadrokarton">Sádrokarton</a> <a href="#podlahy">Podlahy</a> <a href="#poptavka">Poptávka</a> <a href="credits.html">Zdroje fotografií</a></p>
+  <div class="wrap foot__top">
+    <div>
+      <a class="logo" href="#"><b aria-hidden="true">J+R</b>J PLUS R STAV</a>
+      <p style="margin-top:20px">Sádrokartonové příčky, podhledy, předstěny a podkroví. Plovoucí a vinylové podlahy. Bystřany u Teplic, od roku 2003.</p>
+      <a class="btn btn--light" href="#poptavka" style="margin-top:28px">Poslat poptávku</a>
+    </div>
+    <div>
+      <h3>Stránka</h3>
+      <ul><li><a href="#sluzby">Služby</a></li><li><a href="#proc">Proč my</a></li><li><a href="#postup">Postup</a></li><li><a href="#dotazy">Dotazy</a></li></ul>
+    </div>
+    <div>
+      <h3>Firma</h3>
+      <ul><li>J plus R stav s.r.o.</li><li>Bystřany, okres Teplice</li><li>IČO 25479521</li></ul>
+    </div>
+  </div>
+  <div class="foot__contact">
+    <a href="tel:+420602295845">602 295 845</a>
+    <a href="mailto:renda.cajthaml@seznam.cz">renda.cajthaml@seznam.cz</a>
+  </div>
+  <div class="wrap foot__base">
+    <span>© 2026 J plus R stav s.r.o.</span>
+    <a href="credits.html">Zdroje fotografií</a>
   </div>
 </footer>
 
 <nav class="dock" aria-label="Rychlý kontakt">
-  <a class="btn btn--tel" href="tel:+420602295845">Zavolat</a>
-  <a class="btn btn--go" href="#poptavka">Poptávka</a>
+  <a class="btn btn--line" href="tel:+420602295845">Zavolat</a>
+  <a class="btn btn--dark" href="#poptavka">Poptat</a>
 </nav>
 
-<script src="js/site.js" defer></script>
+<script src="leadform/leadform.js" defer></script>
+<script>
+document.querySelectorAll('[data-pick]').forEach(function (a) {
+  a.addEventListener('click', function () {
+    var box = document.querySelector('.lf input[name="sluzby"][value="' + a.dataset.pick + '"]');
+    if (box) box.checked = true;
+  });
+});
+</script>
 </body>
 </html>
